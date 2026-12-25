@@ -1,3 +1,7 @@
+# AviUI
+
+Avi-UI: a fullscreen, cross-platform terminal emulator and system monitor with a sci-fi computer interface.
+
 <p align="center">
   <br>
   <img alt="Logo" src="media/logo.png">
@@ -164,5 +168,3 @@ Huge thanks to [Rob "Arscan" Scanlon](https://github.com/arscan) for making the 
 ## Licensing
 
 Licensed under the [GPLv3.0](https://github.com/GitSquared/edex-ui/blob/master/LICENSE).
-#   A v i U I  
- 
